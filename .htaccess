@@ -1,0 +1,4 @@
+PassengerEnabled on
+PassengerAppRoot /home/ch686a7f851a0fa/eeuez_job
+PassengerPython /home/ch686a7f851a0fa/virtualenv/eeuez_job/3.12/bin/python
+WSGIApplicationGroup %{GLOBAL}
